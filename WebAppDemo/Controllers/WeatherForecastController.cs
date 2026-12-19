@@ -6,6 +6,7 @@ namespace WebAppDemo.Controllers
     [Route("[controller]")]
     public class WeatherForecastController : ControllerBase
     {
+        //This is WeatherForecastController
         private static readonly string[] Summaries =
         [
             "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
